@@ -154,7 +154,7 @@ Ice permaneceu no mesmo lugar.
 
 
 
-Dark poderia ter realizado o teletransporte instantaneamente. Entretanto, por algum motivo, havia escolhido utilizar uma técnica que levaria dois meses e dois dias somente para a viagem de ida.
+Dark poderia ter realizado o teletransporte instantaneamente. Entretanto, por algum motivo, havia escolhido utilizar uma técnica que levaria dois meses e dois dias para cada trecho da viagem
 
 
 
